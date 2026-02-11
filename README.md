@@ -1,10 +1,4 @@
-# Module 7 - Containers with Docker
-
-This repository contains a demo project created as part of my **DevOps studies** in the **TechWorld with Nana – DevOps Bootcamp**.
-
-https://www.techworld-with-nana.com/devops-bootcamp
-
-***Demo Project:*** Create Docker repository on Nexus and push to it
+# Create Docker repository on Nexus and push to it
 
 ***Technologies used:*** Docker, Nexus, DigitalOcean, Linux
 
@@ -125,7 +119,7 @@ You should see a `Login Succeeded` message upon successful authentication.
 If you haven't already built your application image, build it now:
 
 ```sh
-docker build -t my-app:1.0 .
+docker build --platform linux/amd64 -t my-app:1.0 .
 ```
 
 This command builds the Docker image from the Dockerfile in the current directory and tags it as `my-app:1.0`.
@@ -165,3 +159,6 @@ curl -u docker:pass -X GET 'http://<DROPLET_IP>:8081/service/rest/v1/components?
 ```
 
 This command retrieves all components stored in the `docker-hosted` repository.
+
+---
+Reference: https://www.techworld-with-nana.com/devops-bootcamp
